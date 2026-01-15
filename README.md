@@ -91,7 +91,7 @@ python -m streamlit run quiz.py
 
 ## 📸 Screenshots
 
-*(Add screenshots of the running application here)*
+
 
 * Start Page
 * Question Interface
@@ -135,8 +135,6 @@ I would like to thank **Vertex Development** for providing this opportunity to w
 ## 📬 Contact
 
 **Name:** Disha Vishwakarma
-**LinkedIn:** *(Add your LinkedIn profile link)*
-**GitHub:** *(Add your GitHub profile link)*
 
 ---
 
